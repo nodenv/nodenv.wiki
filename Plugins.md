@@ -1,1 +1,4 @@
-* [nodenv-default-packages](https://github.com/nicknovitski/nodenv-default-packages): install a list of default packages any time you install a version with node-build
+* [node-build](https://github.com/OiNutter/node-build): **install NodeJS**
+* [nodenv-vars](https://github.com/OiNutter/nodenv-vars): safely sets global and per-project **environment variables**
+* [nodenv-update](https://github.com/charlesbjohnson/nodenv-update): **update nodenv** and installed plugins
+* [nodenv-default-packages](https://github.com/nicknovitski/nodenv-default-packages): **automatically install** a list of default packages any time you install a version with node-build
