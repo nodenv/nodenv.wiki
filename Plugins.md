@@ -11,5 +11,6 @@ These plugins may be installed with [Homebrew](http://brew.sh) via the [homebrew
 * [nodenv-package-rehash](https://github.com/jasonkarns/nodenv-package-rehash): automatically runs nodenv rehash every time you install or uninstall an npm package
 
     **How**: uses npm's `postinstall`/`postuninstall` lifecycle hooks to rehash whenever a package is installed/uninstalled globally
+* [nodenv-package-json-engine](https://github.com/hurrymaplelad/nodenv-package-json-engine): detects node version based on the [engines](https://docs.npmjs.com/files/package.json#engines) field of the current tree's package.json
 * [nodenv-update](https://github.com/charlesbjohnson/nodenv-update): update nodenv and installed plugins
 * [nodenv-vars](https://github.com/OiNutter/nodenv-vars): safely sets global and per-project environment variables
