@@ -1,6 +1,7 @@
 These plugins may be installed with [Homebrew](http://brew.sh) via the [homebrew-nodenv](https://github.com/jawshooah/homebrew-nodenv) tap:
 
 * [node-build](https://github.com/OiNutter/node-build): **install NodeJS**
+* [node-build-update-defs](https://github.com/jasonkarns/node-build-update-defs): scrape build definitions from nodejs.org and iojs.org
 * [nodenv-aliases](https://github.com/jasonkarns/nodenv-aliases): create aliases for nodenv Node versions
 * [nodenv-default-packages](https://github.com/nicknovitski/nodenv-default-packages): automatically install a list of default packages any time you install a new version with node-build
 * [nodenv-each](https://github.com/jasonkarns/nodenv-each): execute the same command with each installed Node
