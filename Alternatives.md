@@ -10,11 +10,14 @@
 
 [wfarr/nodenv](https://github.com/wfarr/nodenv)
  - originally used in boxen?
- - has the main homebrew name 'nodenv'
 
 [nodebrew](https://github.com/hokaccha/nodebrew)
 
 [nave](https://github.com/isaacs/nave)
+
+[ndenv](https://github.com/riywo/ndenv)
+
+[nenv](https://github.com/ryuone/nenv)
 
 [node-bin](https://www.npmjs.com/package/node-bin)
 
