@@ -1,6 +1,8 @@
 - [n](https://github.com/tj/n)
    - doesn't support windows
 - [nave](https://github.com/isaacs/nave)
+   - doesn't support windows
+   - doesn't support fish? (officially, only supports bash/zsh)
 - [ndenv](https://github.com/riywo/ndenv)
 - [nenv](https://github.com/ryuone/nenv)
 - [node-bin](https://www.npmjs.com/package/node-bin)
