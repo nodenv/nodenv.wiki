@@ -5,7 +5,7 @@ To install nodenv for usage by all users on the system, this will provide the pr
     git clone https://github.com/nodenv/nodenv.git /usr/local/lib/nodenv
     sudo /usr/sbin/groupadd nodenv
     sudo chgrp -R nodenv /usr/local/lib/nodenv
-    sudo chmod g+ws /usr/local/lib/nodenv
+    sudo chmod -R g+ws /usr/local/lib/nodenv
 
 Then add the following to `/etc/profile.d/nodenv.sh`
 
