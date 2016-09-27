@@ -1,6 +1,6 @@
 When working on multi-user systems, sometimes it's nice to have a global install of node.js for all to use / share.
 
-To install nodenv for usage by all users on the system, this will provide the proper environment variables to be set on login shells. Setting the group ownership allows members of the group to manage nodenv, below creates a new group, you can use a pre-existing one also. To add a user to this group `usermod -aG nodenv user`. Adding a user to this group is not required to use node.js
+To install nodenv for usage by all users on the system, this will provide the proper environment variables to be set on login shells. Setting the group ownership allows members of the group to manage nodenv, below creates a new group, you can use a pre-existing one also. To add a user to this group `usermod -aG nodenv user`. 
 
     git clone https://github.com/nodenv/nodenv.git /usr/local/lib/nodenv
     sudo /usr/sbin/groupadd nodenv
