@@ -17,7 +17,7 @@
       - [nvm-windows](https://github.com/coreybutler/nvm-windows)
    - doesn't support fish shell
    - cannot pass additional arguments to configure when building
-
+- [nvs](https://github.com/jasongin/nvs)
 
 Related, but not really a standalone alternative:
 
