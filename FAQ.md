@@ -1,5 +1,3 @@
-Frequently Asked Questions:
-
 # node is not available
 
 - `"The program 'node' is currently not installed"`
