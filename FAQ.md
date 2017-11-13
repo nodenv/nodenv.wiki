@@ -1,3 +1,16 @@
+# available node versions are out of date
+
+nodenv (being forked from rbenv) uses node-build to install new versions of node. node-build (being forked from ruby-build) bundles the build definition files for the versions of node it can install (for reasons). This means you need to keep node-build up to date to install recent versions of node. (At least until [nodenv/node-build#145](https://github.com/nodenv/node-build/issues/145) is completed.) Accordingly, how you update node-build depends on how it was installed:
+
+- homebrew: `brew update && brew upgrade nodenv node-build`
+- git: `git pull origin master` (or appropriate remote name)
+
+Other options:
+- use the [nodenv-update](https://github.com/nodenv/nodenv-update) plugin: `nodenv update`
+- scrape your own build definitions with [node-build-update-defs plugin](https://github.com/nodenv/node-build-update-defs): `nodenv update-version-defs`
+
+
+
 # node is not available
 
 - `"The program 'node' is currently not installed"`
