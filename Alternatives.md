@@ -10,6 +10,7 @@
 - [nodeenv](https://github.com/ekalinin/nodeenv)
 - [nodenv](https://github.com/wfarr/nodenv) (wfarr's)
    - originally used in boxen?
+- [nodenv-win](https://github.com/sptndc/nodenv-win)
 - [nvm](https://github.com/creationix/nvm)
    - doesn't automatically switch versions
    - doesn't support windows
