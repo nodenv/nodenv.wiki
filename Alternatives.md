@@ -1,3 +1,4 @@
+- [asdf](https://github.com/asdf-vm/asdf) with it's [nodejs plugin](https://github.com/asdf-vm/asdf-nodejs)
 - [n](https://github.com/tj/n)
    - doesn't support windows
 - [nave](https://github.com/isaacs/nave)
