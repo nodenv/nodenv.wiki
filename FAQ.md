@@ -30,3 +30,36 @@ nodenv keeps shims around in two cases:
 - The shim was kept around by a plugin. Check your list of plugins: `nodenv hooks rehash`
 
 Typically this is as easy as `ls -al $(nodenv root)/versions/*/bin` and you'll find the offending bin still lives in one of your node versions. Remove it and then `nodenv rehash`.
+
+# npm warning about mismatched binaries
+
+```
+npm WARN lifecycle The node binary used for scripts is /Users/$USERNAME/.nodenv/shims/node but npm is using /usr/local/Cellar/node/10.10.0/bin/node itself. 
+Use the `--scripts-prepend-node-path` option to include the path for the node binary npm was executed with.
+```
+
+### TL;DR: Best workaround: configure the `scripts-prepend-node-path` npm setting:
+
+```
+npm config set scripts-prepend-node-path auto
+```
+
+As the docs state, this feature of npm is about whether the current node executable matches the one that invoked npm. nodenv uses a shim to determine which executable to use. Thus, the node executable first in the path for any npm scripts is nodenv's shim. If you currently don't have a node version selected by nodenv, then the node executable that is running npm is your `system` node (typically one installed separately from nodenv, like through homebrew or your OS). ergo, mismatch
+
+https://docs.npmjs.com/misc/config#scripts-prepend-node-path
+
+The options for this setting are:
+- `false` never prepend the "actual" node executable to `PATH`
+- `true` always prepend the "actual" node executable to `PATH`
+- `auto` only prepend the "actual" node executable to `PATH` if mismatch
+- `warn-only` same as false, but issue the annoying warning message if mismatch
+
+Any of the options besides `warn-only` will work to silence the message.
+
+`false` is safe to use if you are confident that npm and node will both run through the nodenv shims and resolve to your `system` node. This is a safe assumption if using a recommended installation of nodenv where nodenv's shims are first in `PATH`.
+
+`true` is safe to use if you're okay with the fact that any node invocation from your scripts will bypass nodenv and will use the node executable resolved by npm. This should also be fine since the one the npm resolves to should always be the same node that nodenv _would_ have resolved to. (Remember, nodenv's npm and node shims both resolve to the same node installation.)
+
+`auto` is really just the same as `true`, but should only need to prepend the PATH whenever you don't have a nodenv version selected.
+
+Personally, I recommend `auto`. The only time I can imagine where this configuration option isn't safe is if, somehow, you invoke an npm executable that _isn't_ nodenv's shim, but the node first in PATH is nodenv's shim.
