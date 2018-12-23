@@ -11,11 +11,10 @@
    - written in Python
 - [nodenv](https://github.com/wfarr/nodenv) (wfarr's)
    - originally used in boxen?
-- [nodenv-win](https://github.com/sptndc/nodenv-win)
 - [nvm](https://github.com/creationix/nvm)
    - doesn't automatically switch versions
    - derivatives that support native Windows
-      - [nvmw](https://github.com/hakobera/nvmw)
+      - [nvmw](https://github.com/hakobera/nvmw) (deprecated)
       - [nvm-windows](https://github.com/coreybutler/nvm-windows)
    - doesn't support fish shell
    - cannot pass additional arguments to configure when building
