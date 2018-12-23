@@ -4,7 +4,7 @@
    - doesn't support fish? (officially, only supports bash/zsh)
 - [ndenv](https://github.com/riywo/ndenv)
 - [nenv](https://github.com/ryuone/nenv)
-- [node-bin](https://www.npmjs.com/package/node-bin)
+- [node](https://www.npmjs.com/package/node)
 - [nodebrew](https://github.com/hokaccha/nodebrew)
    - written in Perl
 - [nodeenv](https://github.com/ekalinin/nodeenv)
