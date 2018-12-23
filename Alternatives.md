@@ -6,7 +6,9 @@
 - [nenv](https://github.com/ryuone/nenv)
 - [node-bin](https://www.npmjs.com/package/node-bin)
 - [nodebrew](https://github.com/hokaccha/nodebrew)
+   - written in Perl
 - [nodeenv](https://github.com/ekalinin/nodeenv)
+   - written in Python
 - [nodenv](https://github.com/wfarr/nodenv) (wfarr's)
    - originally used in boxen?
 - [nodenv-win](https://github.com/sptndc/nodenv-win)
