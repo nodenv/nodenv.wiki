@@ -1,8 +1,6 @@
 - [asdf](https://github.com/asdf-vm/asdf) with its [nodejs plugin](https://github.com/asdf-vm/asdf-nodejs)
 - [n](https://github.com/tj/n)
-   - doesn't support windows
 - [nave](https://github.com/isaacs/nave)
-   - doesn't support windows
    - doesn't support fish? (officially, only supports bash/zsh)
 - [ndenv](https://github.com/riywo/ndenv)
 - [nenv](https://github.com/ryuone/nenv)
@@ -14,7 +12,7 @@
 - [nodenv-win](https://github.com/sptndc/nodenv-win)
 - [nvm](https://github.com/creationix/nvm)
    - doesn't automatically switch versions
-   - doesn't support windows
+   - derivatives that support native Windows
       - [nvmw](https://github.com/hakobera/nvmw)
       - [nvm-windows](https://github.com/coreybutler/nvm-windows)
    - doesn't support fish shell
