@@ -54,7 +54,7 @@ This is tremendously helpful when debugging, for if you know one *env tool, you 
 
 ## Windows
 
-nodenv requires bash and doesn't work (natively) on Windows. However, nodenv should work fine on Windows Subsystem for Linux (WSL) and possibly also cygwin and mingw. For a native solution, I might suggest [nvs](https://github.com/jasongin/nvs)
+nodenv requires bash being available (though bash needn't be the user's shell) and doesn't work natively on Windows. However, nodenv should work fine on Windows Subsystem for Linux (WSL) and possibly also cygwin and mingw. For a native solution, I might suggest [nvs](https://github.com/jasongin/nvs)
 
 ## CLI Consistency
 
