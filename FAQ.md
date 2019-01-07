@@ -83,11 +83,11 @@ Then create file `$(nodenv root)/bin/npm-cli.js` with the following contents:
 ```js
 #!/usr/bin/env node
 
-var nodenvRoot = require('path').resolve(__dirname, '..')
+const nodenvRoot = require('path').resolve(__dirname, '..')
 process.env.NODENV_ROOT = nodenvRoot
-process.exitCode = require('child_process')
-  .spawnSync(`${nodenvRoot}/shims/npm`, process.argv.slice(2), {env: process.env, stdio: 'inherit'})
-  .status
+require('child_process')
+  .spawn(nodenvRoot + '/shims/npm', process.argv.slice(2), {env: process.env, stdio: 'inherit'})
+  .on('close', process.exit)
 ```
 
-This will trick WebStorm into thinking it has found npm's package directory; but will still invoke npm through nodenv's shim, therefore run on the correct node version. (The above script supports node 0.12+)
+This will trick WebStorm into thinking it has found npm's package directory; but will still invoke npm through nodenv's shim, therefore run on the correct node version. (The above script supports node 0.10+; possibly even older)
