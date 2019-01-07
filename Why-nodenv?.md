@@ -49,3 +49,13 @@ This is particularly helpful for developers who work in both node and ruby or py
 
 Even more than just CLI commands themselves, the _semantics_ of those commands and how the *env tools behave are the same. 
 This is tremendously helpful when debugging, for if you know one *env tool, you know them all.
+
+# Why _not_ nodenv?
+
+## Windows
+
+nodenv requires bash and doesn't work (natively) on Windows. However, nodenv should work fine on Windows Subsystem for Linux (WSL) and possibly also cygwin and mingw. For a native solution, I might suggest [nvs](https://github.com/jasongin/nvs)
+
+## CLI Consistency
+
+While I strongly recommend rbenv over rvm, if you are a committed rvm user then it might make sense to stick with nvm in order to get a similar command interface. (Though I personally don't think the consistency would be worth nvm's performance penalty.)
