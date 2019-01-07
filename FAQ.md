@@ -63,3 +63,29 @@ Any of the options besides `warn-only` will work to silence the message.
 `auto` is really just the same as `true`, but should only need to prepend the PATH whenever you don't have a nodenv version selected.
 
 Personally, I recommend `auto`. The only time I can imagine where this configuration option isn't safe is if, somehow, you invoke an npm executable that _isn't_ nodenv's shim, but the node first in PATH is nodenv's shim.
+
+# JetBrains WebStorm integration for npm
+
+Common errors running npm scripts through WebStorm or other JetBrains products:
+- `Cannot resolve 'npm' package manager`
+- `Please specify npm or yarn package: cannot find "bin/npm-cli.js" inside "___" directory`
+
+This is because JetBrains' npm integration is broken. Rather than invoking the npm (or yarn) executable that exists in `PATH`, they presume that there is a `bin/npm-cli.js` script relative to the npm package directory. Of course, with shims this is not the case.
+
+Despite a lot of discussions on JetBrains' support forum and on stack overflow, the issue is _not_ a `PATH` issue. Ensuring that WebStorm is running with the proper `PATH` (via .profile/.bash_profile tweaks, or .plist hacks) will not resolve the problem.
+
+A good workaround is to tell WebStorm to treat nodenv itself as the package manager. Set `Languages & Frameworks -> Node.js and NPM -> Package manager` to your $NODENV_ROOT. (commonly `~/.nodenv`)
+
+Then create file `$(nodenv root)/bin/npm-cli.js` with the following contents:
+
+```js
+#!/usr/bin/env node
+
+var nodenvRoot = require('path').resolve(__dirname, '..')
+process.env.NODENV_ROOT = nodenvRoot
+process.exitCode = require('child_process')
+  .spawnSync(`${nodenvRoot}/shims/npm`, process.argv.slice(2), {env: process.env, stdio: 'inherit'})
+  .status
+```
+
+This will trick WebStorm into thinking it has found npm's package directory; but will still invoke npm through nodenv's shim, therefore run on the correct node version. (The above script supports node 0.12+)
