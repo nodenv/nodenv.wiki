@@ -10,15 +10,21 @@ They both require some form of 'use' command to activate a given version; which 
 
 ## Architecture
 
-To gain auto-switching capability, one must use avn in conjunction with either nvm, n or nodebrew.
+To gain autoswitching capability, one must use avn in conjunction with either nvm, n or nodebrew.
 However, avn requires overriding the builtin shell commands `cd`, `pushd` and `popd`; which can be considered dangerous and error prone.
 (ie, what happens if a user has their own cd-wrapping functions, or perhaps a cd alias, etc)
 
 Nodenv accomplishes its auto switching by inserting a directory of shims into `$PATH`.
-This means nodenv does not need to have anything loaded into the shell itself; nor rely on overriding shell commands.
-(This also has the side effect of not having any performance impact on commands that don't involve running node itself;
-as opposed to nvm's need to be loaded into the shell, or avn's need to run code _every time you change directories_.
-https://www.google.com/search?q=nvm+slow+startup)
+This means nodenv does not need to have anything loaded into the shell itself [1]; nor rely on overriding builtin shell commands.
+
+1. While nodenv doesn't _require_ shell integration for functionality, it is recommended to include nodenv-init in your shell startup. This defines a `nodenv` wrapper function which ensures the shell's command lookup cache gets cleared whenever nodenv rehash is run; and also adds a helpful subcommand for setting/clearing the active node version per shell instance.
+
+## Performance
+
+Since nodenv doesn't require shell integration or overriding of builtin commands, nodenv adds no performance penalty to shell startup nor to commands that don't involve running node itself. Contrast this with nvm which _requires_ being loaded into the shell; or avn which needs to run code _every time you change directories_.
+
+- https://github.com/creationix/nvm/issues/1277
+- https://www.google.com/search?q=nvm+slow+startup 
 
 ## Shell support
 
