@@ -74,7 +74,9 @@ This is because JetBrains' npm integration is broken. Rather than invoking the n
 
 Despite a lot of discussions on JetBrains' support forum and on stack overflow, the issue is _not_ a `PATH` issue. Ensuring that WebStorm is running with the proper `PATH` (via .profile/.bash_profile tweaks, or .plist hacks) will not resolve the problem.
 
-A good workaround is to tell WebStorm to treat nodenv itself as the package manager. Set `Languages & Frameworks -> Node.js and NPM -> Package manager` to your $NODENV_ROOT. (commonly `~/.nodenv`)
+### Workaround
+
+Tell WebStorm to treat nodenv itself as the package manager. Set `Languages & Frameworks -> Node.js and NPM -> Package manager` to your $NODENV_ROOT. (commonly `~/.nodenv`)
 
 Then create file `$(nodenv root)/bin/npm-cli.js` with the following contents:
 
