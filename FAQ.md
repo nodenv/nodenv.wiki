@@ -1,4 +1,4 @@
-# available node versions are out of date
+## available node versions are out of date
 
 nodenv (being forked from rbenv) uses node-build to install new versions of node. node-build (being forked from ruby-build) bundles the build definition files for the versions of node it can install (for reasons). This means you need to keep node-build up to date to install recent versions of node. (At least until [nodenv/node-build#145](https://github.com/nodenv/node-build/issues/145) is completed.) Accordingly, how you update node-build depends on how it was installed:
 
@@ -11,7 +11,7 @@ Other options:
 
 
 
-# node is not available
+## node is not available
 
 - `"The program 'node' is currently not installed"`
 - `"node: command not found"`
@@ -22,7 +22,7 @@ This indicates that either nodenv isn't running or the shims aren't in `PATH`. P
 
 #2 can be done for you automatically by adding `eval "$(nodenv init -)"` to your `~/.bashrc` as instructed by the output of `nodenv init`
 
-# cannot remove shim
+## cannot remove shim
 
 nodenv keeps shims around in two cases:
 
@@ -31,7 +31,7 @@ nodenv keeps shims around in two cases:
 
 Typically this is as easy as `ls -al $(nodenv root)/versions/*/bin` and you'll find the offending bin still lives in one of your node versions. Remove it and then `nodenv rehash`.
 
-# npm warning about mismatched binaries
+## npm warning about mismatched binaries
 
 ```
 npm WARN lifecycle The node binary used for scripts is /Users/$USERNAME/.nodenv/shims/node but npm is using /usr/local/Cellar/node/10.10.0/bin/node itself. 
@@ -64,7 +64,7 @@ Any of the options besides `warn-only` will work to silence the message.
 
 Personally, I recommend `auto`. The only time I can imagine where this configuration option isn't safe is if, somehow, you invoke an npm executable that _isn't_ nodenv's shim, but the node first in PATH is nodenv's shim.
 
-# JetBrains WebStorm integration for npm
+## JetBrains WebStorm integration for npm
 
 Common errors running npm scripts through WebStorm or other JetBrains products:
 - `Cannot resolve 'npm' package manager`
