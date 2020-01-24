@@ -3,6 +3,7 @@
 - [nave](https://github.com/isaacs/nave)
    - doesn't support fish? (officially, only supports bash/zsh)
 - [ndenv](https://github.com/riywo/ndenv)
+   - deprecated
 - [nenv](https://github.com/ryuone/nenv)
 - [node](https://www.npmjs.com/package/node)
 - [nodebrew](https://github.com/hokaccha/nodebrew)
