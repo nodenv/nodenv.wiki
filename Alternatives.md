@@ -10,7 +10,6 @@
    - written in Perl
 - [nodeenv](https://github.com/ekalinin/nodeenv)
    - written in Python
-- [nodenv](https://github.com/nodenv/nodenv) (nodenv/nodenv)
 - [nodenv](https://github.com/wfarr/nodenv) (wfarr's)
    - originally used in boxen?
 - [nvm](https://github.com/creationix/nvm)
