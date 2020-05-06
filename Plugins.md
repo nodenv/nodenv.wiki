@@ -13,5 +13,6 @@ These plugins may be installed with [Homebrew](http://brew.sh) via the [homebrew
 
     **How**: uses npm's `postinstall`/`postuninstall` lifecycle hooks to rehash whenever a package is installed/uninstalled globally
 * [nodenv-package-json-engine](https://github.com/hurrymaplelad/nodenv-package-json-engine): detects node version based on the [engines](https://docs.npmjs.com/files/package.json#engines) field of the current tree's package.json
+* [nodenv-nvmrc](https://github.com/ouchxp/nodenv-nvmrc): detects node version based on the .nvmrc file
 * [nodenv-update](https://github.com/nodenv/nodenv-update): update nodenv and installed plugins
 * [nodenv-vars](https://github.com/nodenv/nodenv-vars): safely sets global and per-project environment variables
