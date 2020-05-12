@@ -32,6 +32,19 @@ To update to the latest nodenv and update node-build with newly released Node ve
 $ zplug update RiverGlide/nodenv
 ~~~
 
+## npm
+
+While it may seem counterintuitive, nodenv can be installed via npm.
+This mechanism requires that a version of node and npm are already installed on the system.
+Most likely, once nodenv is installed, this version will be considered the `system` node by nodenv.
+
+~~~ sh
+npm install -g @nodenv/nodenv @nodenv/node-build
+~~~
+
+Many of the nodenv plugins are also published to npm: https://www.npmjs.com/search?q=%40nodenv
+
+
 # Multi-User Global Install
 
 When working on multi-user systems, sometimes it's nice to have a single global installation of node.js for all to use.
