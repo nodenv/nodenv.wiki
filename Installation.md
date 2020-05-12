@@ -2,6 +2,8 @@ There are many ways to install nodenv.
 The primary installation methods are [documented on the readme](https://github.com/nodenv/nodenv/blob/master/README.md#installation);
 but depending on your setup, an alternative method may be preferred.
 
+<!-- toc -->
+
 ## Homebrew on macOS (or Linuxbrew on Linux)
 
 https://github.com/nodenv/nodenv#homebrew-on-macos
