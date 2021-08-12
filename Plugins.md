@@ -6,9 +6,6 @@ These plugins may be installed with [Homebrew](http://brew.sh) via the [homebrew
 * [nodenv-default-packages](https://github.com/nodenv/nodenv-default-packages): automatically install a list of default packages any time you install a new version with node-build
 * [nodenv-each](https://github.com/nodenv/nodenv-each): execute the same command with each installed Node
 * [nodenv-npm-migrate](https://github.com/nodenv/nodenv-npm-migrate): migrate global packages from one Node installation to another
-* [nodenv-npm-rehash](https://github.com/nodenv/nodenv-npm-rehash): automatically runs nodenv rehash every time you install or uninstall an npm package
-
-    **How**: wraps the `npm` executable and triggers a rehash if the subcommand to npm is `install` or `uninstall`
 * [nodenv-package-rehash](https://github.com/nodenv/nodenv-package-rehash): automatically runs nodenv rehash every time you install or uninstall an npm package
 
     **How**: uses npm's `postinstall`/`postuninstall` lifecycle hooks to rehash whenever a package is installed/uninstalled globally
