@@ -20,6 +20,7 @@
    - doesn't support fish shell
    - cannot pass additional arguments to configure when building
 - [nvs](https://github.com/jasongin/nvs)
+- [volta](https://volta.sh/)
 
 Related, but not really a standalone alternative:
 
