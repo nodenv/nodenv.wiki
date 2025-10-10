@@ -1,0 +1,28 @@
+# 📘 nodenv Wiki Navigation
+
+## 🏁 Getting Started
+- [Introduction](Home)
+- [Installation Guide](Installation)
+- [Quick Start](Getting-Started)
+- [Command Reference](Commands)
+
+## ⚙️ Configuration
+- [Global vs Local Versions](Global-and-Local)
+- [Environment Variables](Environment-Variables)
+- [Plugin Management](Plugins)
+
+## 🧩 Integration
+- [Using nodenv with GitHub Actions](CI-Integration)
+- [Using nodenv in ERIFY Infrastructure](ERIFY-Integration)
+- [Custom Builds & Hooks](Custom-Builds)
+
+## 🧠 Guides
+- [Troubleshooting](Troubleshooting)
+- [Advanced Usage](Advanced-Usage)
+- [Version Policies](Version-Policies)
+
+## 🪙 About
+- [Credits](Credits)
+- [Contributing](Contributing)
+- [License](License)
+- [Changelog](Changelog)
