@@ -1,3 +1,0 @@
-cd myproject
-# choose Node.js version 24.1.0:
-nodenv local 24.1.0
