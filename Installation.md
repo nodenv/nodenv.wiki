@@ -1,16 +1,16 @@
 There are many ways to install nodenv.
-The primary installation methods are [documented on the readme](https://github.com/nodenv/nodenv/blob/master/README.md#installation);
+The primary installation methods are [documented on the readme](https://github.com/nodenv/nodenv#installation);
 but depending on your setup, an alternative method may be preferred.
 
 <!-- toc -->
 
 ## Homebrew on macOS (or Linuxbrew on Linux)
 
-https://github.com/nodenv/nodenv#homebrew-on-macos
+https://github.com/nodenv/nodenv#using-package-managers
 
 ## Basic GitHub Checkout
 
-https://github.com/nodenv/nodenv/blob/master/README.md#basic-github-checkout
+https://github.com/nodenv/nodenv#basic-git-checkout
 
 ## ZPlug plugin manager for Zsh
 

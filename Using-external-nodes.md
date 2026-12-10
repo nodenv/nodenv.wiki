@@ -1,6 +1,6 @@
 # Using nodes installed outside of nodenv
 
-Nodenv users typically install their node versions using [node-build](https://github.com/nodenv/node-build) (via its [nodenv-install plugin](https://github.com/nodenv/node-build/blob/master/bin/nodenv-install)). Indeed, for [Homebrew](https://brew.sh) users, node-build is installed by default with the [nodenv formula](https://formulae.brew.sh/formula/nodenv#default). However, it's quite common to want to use nodenv to switch to a node that is installed _outside_ of nodenv's managed versions. Thankfully, nodenv allows switching to any version that exists within `$(nodenv root)/versions`, _including symlinks_!
+Nodenv users typically install their node versions using [node-build](https://github.com/nodenv/node-build) (via its [nodenv-install plugin](https://github.com/nodenv/node-build/blob/main/bin/nodenv-install)). Indeed, for [Homebrew](https://brew.sh) users, node-build is installed by default with the [nodenv formula](https://formulae.brew.sh/formula/nodenv#default). However, it's quite common to want to use nodenv to switch to a node that is installed _outside_ of nodenv's managed versions. Thankfully, nodenv allows switching to any version that exists within `$(nodenv root)/versions`, _including symlinks_!
 
 ## Scenario: runtime from Homebrew (or other package manager)
 
